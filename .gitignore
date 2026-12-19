@@ -1,0 +1,6 @@
+build/
+build-*/
+*.idx
+*.bin
+.vscode/
+.vs/
